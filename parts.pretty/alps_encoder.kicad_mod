@@ -1,0 +1,191 @@
+(footprint "alps_encoder"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2 -0.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c0509330-c024-46ba-baee-46e3a83c372f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "alps_encoder"
+		(at 0 -10.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "aecc2088-acd7-42e0-a937-8ea3b802b2d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de11d67e-c856-4ae7-b92d-dcd374de8372")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f615708f-d096-4c1e-a1e0-25fb279bc630")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Export" ""
+		(at 1 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "544e697a-c197-4db2-8bc3-bcb0e2a4d8fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Group" "Rotary"
+		(at 1 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3740968-893f-475f-a1fc-0e8b18f3dcc5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C110291"
+		(at 1 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0383ff7-2853-4cfb-8868-a8dbb2e62dc9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mount" "TH"
+		(at 1 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f42fa47c-c0b3-4566-ab99-d88b860868b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 3 -3)
+		(end 3 3)
+		(stroke
+			(width 0.16)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0731dbd2-c656-460a-981d-6b6838cab643")
+	)
+	(fp_rect
+		(start -7.5 -10)
+		(end -1.5 10)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "62509148-ac72-4275-b900-4178e4084531")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d59d18f6-c9ad-4be9-afd2-820d0ecc26a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" thru_hole circle
+		(at 2 -5.1 270)
+		(size 2.7 2.7)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a6dff09-fb48-48f5-ad1a-900b36e51375")
+	)
+	(pad "" thru_hole circle
+		(at 2 5.1 270)
+		(size 2.7 2.7)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "543bc4e4-9e73-4807-9699-35f84e42eafd")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.5 270)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "873f0d7f-50c4-41b7-82cf-94b56dcefa02")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0 270)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b10925d1-27ff-4b79-a6d3-5a003e123d9e")
+	)
+	(pad "3" thru_hole circle
+		(at 0 2.5 270)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d1ef1a1a-6f23-463a-bfd9-e6ad49549c0a")
+	)
+	(embedded_fonts no)
+	(model "/home/pager/Documents/other/git/keyboard_zmk/parts.pretty/EC10E12_H07.STEP"
+		(offset
+			(xyz -0.5 0 7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

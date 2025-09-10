@@ -1,0 +1,153 @@
+
+units:
+  kx: 19
+  ky: 19
+  mid: kx + 4
+  big: kx + 6
+points:
+  zones:
+    matrix:
+      # Fix KiCAD placement
+      anchor:
+        shift: [100, -100]
+      columns:
+        pinky:
+          key:
+            column_net: C0
+            splay: -6
+            origin: [-26, -14]
+          rows:
+            bottom:
+            home:
+            top:
+        ring:
+          key:
+            stagger: 12
+            splay: -6
+            origin: [-26, -14]
+            column_net: C1
+          rows:
+            bottom:
+            home:
+            top:
+        middle:
+          key:
+            stagger: 17/3
+            splay: -6
+            origin: [-8, -17]
+            column_net: C2
+          rows:
+            bottom:
+            home:
+            top:
+        index:
+          key:
+            stagger: -6
+            column_net: C3
+          rows:
+            bottom:
+            home:
+            top:
+        inner:
+          key:
+            stagger: 3
+            column_net: C4
+          rows:
+            bottom:
+            home:
+            top:
+      rows:
+        bottom:
+          row_net: R2
+        home:
+          row_net: R1
+        top:
+          row_net: R0
+    thumb:
+      anchor:
+        ref: matrix_middle_bottom
+        shift: [0,-U]
+      columns:
+        rot:
+          key:
+            column_net: C1
+            splay: 0
+            shift: [0, -4]
+          rows:
+            only:
+        first:
+          key:
+            splay: 8
+            shift: [5, -8]
+            column_net: C1
+          rows:
+            only:
+        second:
+          key:
+            splay: -15
+            shift: [10, -9]
+            column_net: C2
+          rows:
+            only:
+        third:
+          key:
+            splay: -15
+            shift: [15, -9]
+            column_net: C3
+          rows:
+            only:
+outlines:
+  board:
+    - what: polygon
+      operation: stack
+      points:
+        - ref: thumb_third_only
+          shift: [0.5mid,1.2mid]
+        - ref: thumb_third_only
+          shift: [0.5mid,-0.5mid]
+        - ref: thumb_second_only
+          shift: [0,-0.5mid]
+        - ref: thumb_first_only
+          shift: [-0.5mid,-0.5mid]
+        - ref: thumb_rot_only
+          shift: [0.4mid,0.3mid]
+        - ref: thumb_rot_only
+          shift: [-0.35mid,0.3mid]
+        - ref: matrix_pinky_bottom
+          shift: [0.5mid,-0.5mid]
+        - ref: matrix_pinky_bottom
+          shift: [-0.5mid,-0.5mid]
+        - ref: matrix_pinky_top
+          shift: [-0.5mid,0.5mid]
+        - ref: matrix_ring_top
+          shift: [-0.5mid,0.5mid]
+        - ref: matrix_middle_top
+          shift: [-0.5mid,0.5mid]
+        - ref: matrix_inner_top
+          shift: [1.3kx,0.6mid]
+        - ref: matrix_inner_bottom
+          shift: [1.3kx,0.1mid]
+      fillet: 3
+  _keys_cuts:
+    - what: rectangle
+      where: true
+      size: [14.2, 14.2]
+  layout:
+    - name: board
+    - operation: subtract
+      name: _keys_cuts
+pcbs:
+  jpgr:
+    outlines:
+      main:
+        outline: board
+    footprints:
+      mx:
+        what: mx
+        where: true
+        params:
+          from: "{{row_net}}"
+          to: "{{column_net}}"
+          keycaps: true
+          reverse: false
+          hotswap: true

@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1_4, C1_3, C1_2, C1",0603,4,0.1uF,
+"S1, S10, S11, S12, S13, S14, S15, S17, S18, S19, S2, S3, S4, S5, S6, S7, S8, S9",Kailh_socket_MX_optional_reversible_platemount_v2,18,,
+"SW_2, SW",5_Way_Switch,2,MU-AS70R,
+TB_CON,PinHeader_2x04_P2.00mm_Vertical,1,PinHeader_2x04_P2.00mm_Vertical,
+U1,nice_nano,1,nice_nano,

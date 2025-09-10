@@ -1,0 +1,138 @@
+(footprint "5_Way_Switch"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html")
+	(tags "rotary encoder")
+	(property "Reference" "SW"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4dedb209-a7f0-4861-ad61-d7eebed0a3d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MU-AS70R"
+		(at 0 4.95 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7bc89788-f1e0-4979-b9bc-02a0cea4f6d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9524dd60-f051-4470-90d0-dace9d4694fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "992bf80e-b711-43a1-bd5d-ae6e5e1fe93e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 7.5 2)
+		(end 8.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e67f647b-cb19-4aca-9d1f-8770e08b0344")
+	)
+	(fp_line
+		(start 8.5 3)
+		(end 7.5 4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5eec5931-f3ac-4e2f-8e7d-bcd201aeb401")
+	)
+	(fp_rect
+		(start -6.4 -5.8)
+		(end 6.4 4.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "b60e6f11-5c03-4b13-a70a-aba2f71ba83e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "36f2f20f-7a48-4a50-a188-1a0b6d8f57a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A" smd rect
+		(at -6.3 -3.7)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c0f46460-eb95-403c-a7ac-4e92fa00be03")
+	)
+	(pad "B" smd rect
+		(at -6.3 0)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "af8380f1-db0e-4688-8cd1-ff6a5348eac4")
+	)
+	(pad "C" smd rect
+		(at -6.3 2.8)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "43f01cf3-f8bb-498e-a4ef-9fc8cbf0c279")
+	)
+	(pad "D" smd rect
+		(at 6.3 2.8)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c899ed82-fbda-4f7c-a73a-c83e80af16a5")
+	)
+	(pad "E" smd rect
+		(at 6.3 0)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1347f91e-9215-456e-a5a6-3cc82ac47775")
+	)
+	(pad "F" smd rect
+		(at 6.3 -3.7)
+		(size 2 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6a2b9f88-8311-4857-9063-459096a4c3af")
+	)
+	(embedded_fonts no)
+)
